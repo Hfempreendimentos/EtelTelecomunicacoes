@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+
+Sitemap: https://eteldf.com.br/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay for all bots (optional, helps server)
+Crawl-delay: 1
